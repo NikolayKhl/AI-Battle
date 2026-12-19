@@ -1,82 +1,30 @@
-# Протестировал GPT-6.3 Astra. Вот что нужно знать.
+# GPT-6.3 Astra
 
-[Смотреть выпуск](https://www.youtube.com/watch?v=URO6O_nmnLg) · [Четыре версии Hungry Fish и ТЗ](#hungry-fish) · [Прогуляться по квартире](https://loft19-tour.vercel.app/) · [Взять кувалду](https://loft19-demolition.vercel.app/)
+## ТЗ и промпт для Hungry Fish
 
-За 30 минут Astra 6.3 собрала игру, которая набрала 97,2% в FishBench. На эталон у меня ушло почти восемь часов. Попробуйте пройти обе версии до конца и сравните, как ведут себя хищники, насколько удобно управлять рыбкой и что происходит, когда она вырастает до размеров крейсера.
-
-## Редизайн «Совета директоров»
-
-[02:34 в выпуске](https://www.youtube.com/watch?v=URO6O_nmnLg&t=154s) · [Исходный сайт](https://strategicboard.ru/)
-
-Я дал трём моделям один и тот же промпт.
-
-> Сделай редизайн этого сайта: strategicboard.ru
->
-> Разберись в бизнес-модели сайта и полностью переработай его дизайн, опираясь на лучшие принципы дизайна и используя лучшие навыки фронтэнд дизайна. Представь что это работа на конкурс, результат должен получить максимальную оценку на dribbble и awwwards. Результат выкладывай на vercel. По возможности добавь анимированную графику. Используй Higgsfield MCP для генерации любых изображений или видео.
-
-| Модель | Первый вариант сайта |
-|---|---|
-| GPT-6.3 Astra ultra | [Открыть сайт](https://strategicboard-redesign-astra63.vercel.app/) |
-| GPT-6.2 Astra ultra | [Открыть сайт](https://strategicboard-redesign-astra.vercel.app/) |
-| Claude Fable 5.2 max | [Открыть сайт](https://strategicboard-redesign-fable.vercel.app/) |
-
-### Пять стилей Astra 6.3
-
-[05:38 в выпуске](https://www.youtube.com/watch?v=URO6O_nmnLg&t=338s) · [Галерея всех пяти вариантов](https://strategicboard-styles-astra63.vercel.app/)
-
-Больше всего мне понравился [Reveal](https://strategicboard-styles-astra63.vercel.app/01/). Проведите мышкой по слову «Стратегия». В [варианте с космонавтом](https://strategicboard-styles-astra63.vercel.app/05/) попробуйте запустить его прямо в заголовок. А в [тоннеле](https://strategicboard-styles-astra63.vercel.app/06/) и [варианте с частицами](https://strategicboard-styles-astra63.vercel.app/02/) покрутите колесо мыши.
-
-Чтобы повторить задание без исходного видео с примерами эффектов, можно дать модели такой промпт.
-
-> Сделай пять вариантов редизайна strategicboard.ru. Сохрани содержание сайта и дай каждому варианту отдельный адрес. В первом проявляй изображение под курсором, как жидкие чернила. Во втором при прокрутке собери из частиц двойную спираль. В третьем проведи камеру с неба в салон самолёта до кресла участника. В четвёртом дай посетителю бросить космонавта на тросе в заголовок. В пятом преврати прокрутку в полёт по галерее. Собери все пять вариантов на одной странице с переключателем и опубликуй на Vercel.
+[Описание игры](GAME_DESCRIPTION.md) · [Требования к игровому миру](WORLD_QUALITY.md) · [Промпт](PROMPT.md)
 
 ## Hungry Fish
 
-[08:45 — эталон](https://www.youtube.com/watch?v=URO6O_nmnLg&t=525s) · [10:08 — игра Astra 6.3](https://www.youtube.com/watch?v=URO6O_nmnLg&t=608s) · [11:55 — FishBench](https://www.youtube.com/watch?v=URO6O_nmnLg&t=715s)
+| Модель | Игра |
+|---|---|
+| GPT-6.3 Astra ultra | <https://hungry-fish-astra63-v2.vercel.app/> |
+| GPT-6.2 Astra ultra | <https://hungry-fish-astra-v2.vercel.app/> |
+| Claude Fable 5.2 max | <https://hungry-fish-fable-v2.vercel.app/> |
+| Claude Opus 5.5 (эталон) | <https://fable-eta-neon.vercel.app/> |
 
-Нажмите на название модели, чтобы запустить её игру в браузере.
+## Редизайн «Совета директоров»
 
-| Играть | FishBench | Время | Эквивалент по API |
-|---|---:|---:|---:|
-| [GPT-6.3 Astra ultra](https://hungry-fish-astra63-v2.vercel.app/) | 97,2% | 30 мин | $23,35 |
-| [Claude Fable 5.2 max](https://hungry-fish-fable-v2.vercel.app/) | 95,5% | 4 ч 07 мин | $81,40 |
-| [GPT-6.2 Astra ultra](https://hungry-fish-astra-v2.vercel.app/) | 92,5% | 51 мин | $26,02 |
-| [Эталон на Claude Opus 5.5 с моими правками](https://fable-eta-neon.vercel.app/) | 100% | 7 ч 49 мин | $498,48 |
+| Версия | Сайт |
+|---|---|
+| Оригинал | <https://strategicboard.ru/> |
+| GPT-6.3 Astra ultra | <https://strategicboard-redesign-astra63.vercel.app/> |
+| GPT-6.2 Astra ultra | <https://strategicboard-redesign-astra.vercel.app/> |
+| Claude Fable 5.2 max | <https://strategicboard-redesign-fable.vercel.app/> |
+| GPT-6.3 Astra · галерея пяти стилей | <https://strategicboard-styles-astra63.vercel.app/> |
 
-Сначала я вместе с Opus 5.5 довёл игру до той версии, которая мне понравилась. Её я принял за 100% и по ней написал ТЗ. Остальные три модели получили это ТЗ и сделали игру за один проход. Суммы в таблице показывают, сколько стоили бы токены по тарифам API. Обе Astra я запускал по подписке.
+[Космонавт](https://strategicboard-styles-astra63.vercel.app/05/) · [Тоннель](https://strategicboard-styles-astra63.vercel.app/06/) · [Reveal](https://strategicboard-styles-astra63.vercel.app/01/) · [Частицы](https://strategicboard-styles-astra63.vercel.app/02/)
 
-### Как повторить тест
+## Квартира в 3D
 
-1. Сохраните два файла в пустую папку. В [GAME_DESCRIPTION.md](GAME_DESCRIPTION.md) описаны правила, рост рыбы, противники, управление и баланс. В [WORLD_QUALITY.md](WORLD_QUALITY.md) собраны требования к свету, воде, декорациям, камере и проверке игры по кадрам.
-2. Откройте эту папку в новой сессии своего ИИ-агента. Скопируйте текст из [PROMPT.md](PROMPT.md) и замените `{PROJECT}` на имя своего проекта в Vercel. В тесте оно совпадало с именем папки.
-3. Если хотите поиграть локально, замените в промпте пункты 3–6 на «Запусти игру локально, проверь, что она открывается и в неё можно играть, и дай мне адрес для браузера».
-
-### Ролики, которые я упоминаю в выпуске
-
-- [Сравнение Astra 6.2 и Fable 5.2 на тех же задачах](https://www.youtube.com/watch?v=6mOldSkTcy4)
-- [Как я делал эталон с Opus 5.5](https://www.youtube.com/watch?v=nTejIUf_BCk)
-- [Как оформить карту в Казахстане для оплаты ChatGPT](https://www.youtube.com/watch?v=0EGJpSUn3LY&t=254s) — с 04:14 про eResidency, с 06:21 про выбор банка и комиссии.
-
-## Запись звонков в Sonora
-
-[14:15 — задание](https://www.youtube.com/watch?v=URO6O_nmnLg&t=855s) · [15:09 — проверка в Zoom](https://www.youtube.com/watch?v=URO6O_nmnLg&t=909s)
-
-> Сделай десктопное приложение для записи звонков в zoom, google meets и тп, чтобы оно работало так же как работает десктопное приложение plaud, только пусть использует API OpenAI для распознавания и складывает текстовые файлы с расшифровкой в папку, которые я укажу.
-
-Astra 6.3 назвала приложение Sonora. Я начал встречу в Zoom и произнёс несколько фраз. Sonora сама начала запись, остановилась через несколько секунд после окончания звонка и показала расшифровку.
-
-## Квартира с Циана в 3D
-
-По фотографиям одной и той же студии площадью 19 м² получились две версии. Обе открываются в браузере.
-
-### [Прогуляться по квартире](https://loft19-tour.vercel.app/) · [16:53 в выпуске](https://www.youtube.com/watch?v=URO6O_nmnLg&t=1013s)
-
-> Сделай мне 3D по этой квартире, чтобы я в браузере мог по ней побродить. Положи на Vercel. Ключевые элементы декора сделай так, чтобы выделялись при наведении мыши и красиво предлагалось нажать на ссылку для покупки.
-
-Для своей версии приложите к запросу ссылку на объявление с фотографиями. В готовой студии передвигайтесь стрелками или кликайте по полу. Мышью можно осмотреться и навести курсор на предметы интерьера.
-
-### [Взять кувалду](https://loft19-demolition.vercel.app/) · [19:12 в выпуске](https://www.youtube.com/watch?v=URO6O_nmnLg&t=1152s)
-
-> Сделай на отдельной ссылке версию, где у меня в руках будет кувалда и абсолютно все объекты в комнате можно разрушать реалистично.
-
-Попробуйте прорубить окно в ванную, как в ролике. Кнопка «Заново» вернёт квартиру в исходное состояние.
+[Прогулка](https://loft19-tour.vercel.app/) · [Версия с кувалдой](https://loft19-demolition.vercel.app/)
