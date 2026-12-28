@@ -24,6 +24,7 @@
 | 8 | Модели Gemini 4: браузерная 3D-игра Hungry Fish по ТЗ | Gemini 4 Hydrogen XHigh · Neon XHigh · Argon High · Carbon High · Claude Opus 5.5 high | [`gemini4-neon/`](gemini4-neon/) | [смотреть](https://www.youtube.com/watch?v=B5t-eHSchY0) |
 | 9 | Тест GPT-6.3 Astra на четырёх задачах — редизайн сайта, Hungry Fish, запись звонков и 3D-квартира | GPT-6.3 Astra ultra · GPT-6.2 Astra ultra · Claude Fable 5.2 max · Claude Opus 5.5 (эталон игры) | [`gpt-6.3-astra/`](gpt-6.3-astra/) | [смотреть](https://www.youtube.com/watch?v=URO6O_nmnLg) |
 | 10 | Шпионские трюки — [детектор лжи](https://lie-dector.vercel.app), [распознавание текста по движениям руки](https://motion-reader-ecru.vercel.app), [чтение по губам](https://lip-reader-eta.vercel.app) и [прогнозы в играх](https://frame-forecast.vercel.app/) | GPT-6.3 Astra | [`astra-spy/`](astra-spy/) | [смотреть](https://www.youtube.com/watch?v=5Rs_0g6gmEM) |
+| 11 | Claude Opus 5.6 против GPT-6.3 Astra — Hungry Fish, игра «Живец», редизайн сайта и пять стилей | Claude Opus 5.6 max · GPT-6.3 Astra ultra · Claude Opus 4.6 max (игра) · Claude Opus 5.5 (эталон игры) | [`claude-opus-5.6/`](claude-opus-5.6/) | [смотреть](https://www.youtube.com/watch?v=REC2YzzWUyQ) |
 
 
 ## Лицензия
